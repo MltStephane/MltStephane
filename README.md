@@ -1,35 +1,40 @@
 ### Hi, I'm Stéphane 👋
 
-Full-stack web developer with a back-end focus, based in Montpellier, France. I've been writing PHP professionally since 2020: **Symfony** at work, **Laravel** for my own products and open source.
+Back-end leaning full-stack developer in Montpellier, France. PHP since 2020: **Symfony** at work, **Laravel** for my own products and open source. Lately I build tooling that keeps AI coding agents honest: deterministic checks instead of rules written in prose.
 
-- 🏢 Full-stack developer at [Free Mobile](https://mobile.free.fr/) and [Free Réunion](https://mobile.free.re/), French telecom operators (Symfony/PHP, Python, React)
+- 🏢 Full-stack developer at [Free Mobile](https://mobile.free.fr/) and [Free Réunion](https://mobile.free.re/) (Symfony, Python, React)
 - 🐘 Co-organizer of the [AFUP Montpellier PHP meetups](https://www.meetup.com/fr-FR/montpellier-php-meetup/) since 2023
-- 🤖 Currently building: Laravel quality tooling designed for AI coding agents, and extensions for [OpenChamber](https://openchamber.dev)
+- 🤖 Building: Laravel quality tooling for AI agents, and extensions for [OpenChamber](https://openchamber.dev)
 
 #### 🚀 Products
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**PetitSyndic**](https://mulot.dev/projects/petitsyndic) | Condominium management software for volunteer property managers: fund calls, charges, budgets, general meetings | Laravel, Livewire |
+| [**PetitSyndic**](https://mulot.dev/projects/petitsyndic) | Condominium management for volunteer property managers: fund calls, charges, budgets, general meetings | Laravel, Livewire |
 | [**Secret Panda**](https://mulot.dev/projects/secret-panda) | Secret Santa draws with anonymous messaging | Laravel, Livewire |
-| [**Kinot**](https://mulot.dev/projects/kinot) | Score keeper for board games, web and mobile, works offline | Laravel |
+| [**Kinot**](https://mulot.dev/projects/kinot) | Board game score keeper, web and mobile, works offline | Laravel |
 
 #### 🧰 Open source
 
-**My packages**
-- [`laravel-quality`](https://github.com/MltStephane/laravel-quality): shared static analysis and architecture rules for Laravel (Larastan config, Pest arch preset, `quality:install`). Deterministic checks that AI agents and humans run instead of rules written in prose.
-- [`openchamber-git-graph`](https://github.com/MltStephane/openchamber-git-graph) · [`openchamber-context`](https://github.com/MltStephane/openchamber-context): OpenChamber extensions (git history graph, Claude Code's `/context` in a sidebar tab).
+**Laravel**
+- [`laravel-quality`](https://github.com/MltStephane/laravel-quality): shared Larastan config, Pest arch preset and a `quality:install` command. The checks AI agents and humans both run before a merge.
+
+**OpenChamber extensions**
+- [`openchamber-git-graph`](https://github.com/MltStephane/openchamber-git-graph): git history graph of the open project
+- [`openchamber-context`](https://github.com/MltStephane/openchamber-context): Claude Code's `/context` for the open session, in a sidebar tab
+- [`openchamber-token-budget`](https://github.com/MltStephane/openchamber-token-budget): how many tokens your Claude or Codex quota really holds
+- [`openchamber-ploi`](https://github.com/MltStephane/openchamber-ploi): your Ploi servers and sites, live HTTP checks, one-click fix sessions
 
 **Merged contributions**
-[laravel/docs](https://github.com/laravel/docs/pull/8509) · [livewire/livewire](https://github.com/livewire/livewire/pulls?q=is%3Apr+author%3AMltStephane+is%3Amerged) · [openchamber/openchamber](https://github.com/openchamber/openchamber/pulls?q=is%3Apr+author%3AMltStephane+is%3Amerged) · [wireui/wireui](https://github.com/wireui/wireui/pulls?q=is%3Apr+author%3AMltStephane+is%3Amerged) · [Laravel-Lang/starter-kits](https://github.com/Laravel-Lang/starter-kits/pulls?q=is%3Apr+author%3AMltStephane+is%3Amerged) · [radicalloop/eodhistoricaldata](https://github.com/radicalloop/eodhistoricaldata/pulls?q=is%3Apr+author%3AMltStephane+is%3Amerged)
+[laravel/docs](https://github.com/laravel/docs/pull/8509) · [livewire/livewire](https://github.com/livewire/livewire/pulls?q=is%3Apr+author%3AMltStephane+is%3Amerged) · [openchamber/openchamber](https://github.com/openchamber/openchamber/pulls?q=is%3Apr+author%3AMltStephane+is%3Amerged) · [wireui/wireui](https://github.com/wireui/wireui/pulls?q=is%3Apr+author%3AMltStephane+is%3Amerged) · [radicalloop/eodhistoricaldata](https://github.com/radicalloop/eodhistoricaldata/pulls?q=is%3Apr+author%3AMltStephane+is%3Amerged)
 
 #### 🛠️ Stack
 
 **Back-end**: PHP 8, Laravel, Livewire, Symfony, Sylius, Python, MySQL, PostgreSQL, Elasticsearch  
-**Front-end**: React, Vue.js, Alpine.js, Tailwind CSS, TypeScript  
-**AI**: agentic coding with Claude Code, OpenCode and OpenChamber  
-**Tooling**: Pest, PHPStan/Larastan, Docker, CI/CD, Linux
+**Front-end**: TypeScript, React, Vue.js, Alpine.js, Tailwind CSS  
+**Quality**: Pest, PHPStan/Larastan, Docker, CI/CD, Linux  
+**AI**: agentic coding with Claude Code, OpenCode and OpenChamber
 
 #### 📫 Find me
 
-[mulot.dev](https://mulot.dev) · [linkedIn](https://www.linkedin.com/in/stephanemulot) · [malt](https://www.malt.fr/profile/stephanemulot)
+[mulot.dev](https://mulot.dev) · [LinkedIn](https://www.linkedin.com/in/stephanemulot) · [Malt](https://www.malt.fr/profile/stephanemulot)
