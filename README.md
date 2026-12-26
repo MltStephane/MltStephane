@@ -18,6 +18,7 @@ Back-end leaning full-stack developer in Montpellier, France. PHP since 2020: **
 
 **Laravel**
 - [`laravel-quality`](https://github.com/MltStephane/laravel-quality): shared Larastan config, Pest arch preset and a `quality:install` command. The checks AI agents and humans both run before a merge.
+- [`laravel-throwaway-email`](https://github.com/MltStephane/laravel-throwaway-email): refuse disposable email addresses with one validation rule, an offline domain list and no setup
 
 **OpenChamber extensions**
 - [`openchamber-git-graph`](https://github.com/MltStephane/openchamber-git-graph): git history graph of the open project
